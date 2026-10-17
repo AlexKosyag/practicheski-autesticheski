@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "last_name": "Иванов",
+    "first_name": "Иван",
+    "middle_name": "Иванович",
+    "birth_date": "2004-03-12",
+    "address": "Москва",
+    "phone": "+7-900-111-22-33",
+    "faculty": "Информатика",
+    "course": 2,
+    "group": "ИВ-21",
+    "average": 4.6
+  },
+  {
+    "id": 2,
+    "last_name": "Петрова",
+    "first_name": "Анна",
+    "middle_name": "Сергеевна",
+    "birth_date": "2005-07-01",
+    "address": "Казань",
+    "phone": "+7-901-222-33-44",
+    "faculty": "Информатика",
+    "course": 1,
+    "group": "ИВ-11",
+    "average": 4.2
+  },
+  {
+    "id": 3,
+    "last_name": "Сидоров",
+    "first_name": "Олег",
+    "middle_name": "Петрович",
+    "birth_date": "2003-11-20",
+    "address": "Москва",
+    "phone": "+7-902-333-44-55",
+    "faculty": "Экономика",
+    "course": 3,
+    "group": "ЭК-31",
+    "average": 3.7
+  },
+  {
+    "id": 4,
+    "last_name": "Кузнецова",
+    "first_name": "Мария",
+    "middle_name": "Ивановна",
+    "birth_date": "2004-01-15",
+    "address": "Самара",
+    "phone": "+7-903-444-55-66",
+    "faculty": "Экономика",
+    "course": 2,
+    "group": "ЭК-22",
+    "average": 3.3
+  },
+  {
+    "id": 5,
+    "last_name": "Смирнов",
+    "first_name": "Алексей",
+    "middle_name": "Николаевич",
+    "birth_date": "2006-05-09",
+    "address": "Москва",
+    "phone": "+7-904-555-66-77",
+    "faculty": "Информатика",
+    "course": 1,
+    "group": "ИВ-11",
+    "average": 4.9
+  }
+]
